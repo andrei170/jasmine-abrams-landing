@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Thriving Researcher Blueprint | Dr. Jasmine Abrams</title>
+<meta name="description" content="Thrive in academia without burning out. The free Thriving Researcher Blueprint shows researchers how to protect their writing time and do the work that counts, from a funded Yale research scientist.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Thriving Researcher Blueprint | Dr. Jasmine Abrams">
+<meta property="og:description" content="Protect your writing time, do the work that counts, build the career. The free blueprint from a funded Yale research scientist.">
+<meta property="og:url" content="https://andrei170.github.io/jasmine-abrams-landing/">
+<meta property="og:image" content="https://andrei170.github.io/jasmine-abrams-hub/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Thriving Researcher Blueprint | Dr. Jasmine Abrams">
+<meta name="twitter:description" content="Protect your writing time, do the work that counts, build the career. The free blueprint for researchers.">
+<meta name="twitter:image" content="https://andrei170.github.io/jasmine-abrams-hub/og-image.png">
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;🎓&lt;/text&gt;&lt;/svg&gt;">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#23201c;
+    --cream:#faf6ee;
+    --cream-2:#f3ecde;
+    --evergreen:#2f5d52;
+    --evergreen-2:#244a41;
+    --brass:#a9802a;
+    --brass-2:#8c6a22;
+    --muted:#6a6359;
+    --line:#e6ddcc;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.18;color:var(--ink);}
+  h1{font-size:2.9rem;}
+  h2{font-size:2.1rem;}
+  h3{font-size:1.25rem;}
+  p{margin-bottom:1rem;}
+  a{text-decoration:none;color:inherit;}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px;}
+  section{padding:78px 0;}
+
+  .btn{display:inline-block;background:var(--evergreen);color:#fff;font-weight:600;font-size:1.04rem;padding:16px 36px;border-radius:6px;border:none;cursor:pointer;letter-spacing:.01em;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;box-shadow:0 8px 22px rgba(47,93,82,.26);}
+  .btn:hover{background:var(--evergreen-2);transform:translateY(-2px);box-shadow:0 12px 28px rgba(47,93,82,.34);}
+  .btn-sm{padding:11px 22px;font-size:.93rem;}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(250,246,238,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;}
+  .wordmark{font-family:'Playfair Display',serif;font-weight:700;font-size:1.2rem;letter-spacing:.01em;color:var(--ink);}
+  .wordmark .dot{color:var(--brass);}
+
+  .hero{background:linear-gradient(180deg,var(--cream-2),var(--cream));padding:92px 0 84px;text-align:center;border-bottom:1px solid var(--line);}
+  .hero .kicker{font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:.78rem;font-weight:700;color:var(--brass);margin-bottom:22px;}
+  .hero h1{max-width:18ch;margin:0 auto;font-size:3.2rem;}
+  .hero h1 .it{font-style:italic;color:var(--evergreen);}
+  .hero-sub{font-size:1.2rem;color:var(--muted);max-width:54ch;margin:24px auto 30px;}
+  .hero-rule{width:60px;height:3px;background:var(--brass);margin:0 auto 26px;}
+  .trust-line{margin-top:24px;font-size:.95rem;color:var(--ink);font-weight:600;}
+
+  .cred{background:var(--ink);color:#f0e9da;padding:26px 0;}
+  .cred-grid{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:center;align-items:center;}
+  .cred-grid span{font-family:'Playfair Display',serif;font-style:italic;font-size:1.05rem;color:#f0e9da;}
+  .cred-grid .dot{color:var(--brass);font-style:normal;}
+
+  .lead{font-size:1.2rem;color:var(--muted);max-width:62ch;}
+  .pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px;}
+  .pain{background:#fff;border:1px solid var(--line);border-left:4px solid var(--evergreen);padding:20px 22px;border-radius:6px;font-weight:600;color:var(--ink);}
+
+  .alt{background:var(--cream-2);}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:42px;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:32px 26px;transition:transform .2s ease, box-shadow .2s ease;}
+  .card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(35,32,28,.1);}
+  .pill-num{font-family:'Playfair Display',serif;width:50px;height:50px;border-radius:50%;background:var(--evergreen);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.3rem;margin-bottom:18px;}
+
+  .vsl-box{max-width:820px;margin:36px auto 0;aspect-ratio:16/9;border-radius:12px;background:linear-gradient(135deg,var(--evergreen-2),var(--evergreen));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#dceae4;border:1px solid rgba(0,0,0,.06);cursor:pointer;transition:transform .2s ease;}
+  .vsl-box:hover{transform:scale(1.01);}
+  .play{width:78px;height:78px;border-radius:50%;background:var(--brass);display:flex;align-items:center;justify-content:center;margin-bottom:18px;box-shadow:0 8px 24px rgba(169,128,42,.4);}
+  .play::after{content:"";border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px;}
+  .vsl-label{font-weight:600;font-size:1.05rem;font-family:'Playfair Display',serif;}
+
+  .stack{max-width:740px;margin:38px auto 0;}
+  .stack-item{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 24px;margin-bottom:14px;}
+  .check{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--evergreen);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;margin-top:2px;}
+  .stack-item h3{font-size:1.08rem;margin-bottom:4px;}
+  .stack-item p{margin:0;color:var(--muted);font-size:.97rem;}
+
+  .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px;}
+  .test{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px;}
+  .test p.quote{font-family:'Playfair Display',serif;font-size:1.12rem;color:var(--ink);font-style:italic;margin-bottom:16px;line-height:1.45;}
+  .test-meta strong{color:var(--evergreen-2);font-size:.95rem;}
+  .test-meta span{color:var(--muted);font-size:.85rem;display:block;}
+
+  .about{background:var(--ink);color:#ece5d6;}
+  .about h2{color:#fff;}
+  .about .eyebrow{color:var(--brass);}
+  .about p{color:#cfc8b9;}
+  .about-grid{display:grid;grid-template-columns:1fr;gap:20px;max-width:760px;margin:0 auto;text-align:center;}
+
+  .optin{background:var(--evergreen);color:#fff;text-align:center;}
+  .optin h2{color:#fff;}
+  .optin p{color:#d7e6e0;max-width:54ch;margin:18px auto 28px;font-size:1.1rem;}
+  .optin .btn{background:var(--brass);box-shadow:0 8px 22px rgba(169,128,42,.32);}
+  .optin .btn:hover{background:var(--brass-2);}
+  .optin-tag{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:700;font-size:.82rem;padding:7px 16px;border-radius:30px;margin-bottom:20px;letter-spacing:.08em;text-transform:uppercase;}
+
+  .faq{max-width:780px;margin:34px auto 0;}
+  .q{border:1px solid var(--line);border-radius:10px;margin-bottom:12px;background:#fff;overflow:hidden;}
+  .q-head{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:20px 24px;font-weight:700;font-size:1.05rem;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:'Playfair Display',serif;}
+  .q-icon{flex-shrink:0;font-size:1.4rem;color:var(--evergreen);transition:transform .25s ease;font-weight:700;}
+  .q.open .q-icon{transform:rotate(45deg);}
+  .q-body{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);}
+  .q-body p{padding:0 24px 20px;margin:0;}
+
+  .final{text-align:center;background:var(--cream-2);}
+  .final h2{max-width:20ch;margin:0 auto 16px;}
+
+  footer{background:var(--ink);color:#b9b09f;padding:40px 0;}
+  .foot-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;}
+  .foot-nav{display:flex;gap:24px;flex-wrap:wrap;}
+  .foot-nav a{color:#b9b09f;font-size:.92rem;transition:color .2s ease;}
+  .foot-nav a:hover{color:#fff;}
+  .copy{font-size:.85rem;color:#8a8273;margin-top:8px;width:100%;}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal.show{opacity:1;transform:none;}
+  .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-weight:700;font-size:.8rem;color:var(--brass);margin-bottom:12px;}
+  .center{text-align:center;}
+
+  @media(max-width:860px){
+    h1{font-size:2.1rem;}.hero h1{font-size:2.2rem;}h2{font-size:1.6rem;}
+    .pillars{grid-template-columns:1fr;}
+    .test-grid{grid-template-columns:1fr;}
+    .pain-grid{grid-template-columns:1fr;}
+    section{padding:56px 0;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="wrap nav-inner">
+    <div class="wordmark">Dr. Jasmine Abrams<span class="dot">.</span></div>
+    <a href="#optin" class="btn btn-sm">Get the Blueprint</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker reveal">For researchers, faculty &amp; grad students</p>
+    <h1 class="reveal">Thrive in academia <span class="it">without burning out.</span></h1>
+    <div class="hero-rule reveal"></div>
+    <p class="hero-sub reveal">The free Thriving Researcher Blueprint: how to protect your writing time and do the work that actually moves your career, from a funded Yale research scientist.</p>
+    <a href="#optin" class="btn reveal">Get the Free Blueprint</a>
+    <p class="trust-line reveal">By Dr. Jasmine Abrams, PhD, Research Scientist at Yale School of Public Health.</p>
+  </div>
+</header>
+
+<!-- CREDIBILITY BAR -->
+<div class="cred">
+  <div class="wrap cred-grid">
+    <span>PhD, Health Psychology</span><span class="dot">&bull;</span>
+    <span>Research Scientist at Yale</span><span class="dot">&bull;</span>
+    <span>50+ publications</span><span class="dot">&bull;</span>
+    <span>Federally funded researcher</span>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow reveal">Let's be honest</p>
+    <h2 class="reveal">Your week is owned by everything except your own work.</h2>
+    <p class="lead reveal">Teaching, service, meetings, email, mentoring. By the time the day ends, the writing and the grants that actually move your career have slipped again. That isn't a discipline problem. Your time is being taken. Sound familiar?</p>
+    <div class="pain-grid">
+      <div class="pain reveal">You never have protected time to write, so your own projects keep stalling.</div>
+      <div class="pain reveal">Publish-or-perish pressure is constant, and the deadlines never stop.</div>
+      <div class="pain reveal">You're burning out, and "work harder" isn't a plan, it's the problem.</div>
+      <div class="pain reveal">Grants slip, papers sit half-finished, and the guilt compounds.</div>
+      <div class="pain reveal">You watch peers get funded and promoted while your work waits.</div>
+      <div class="pain reveal">You got into research for the ideas, not to feel like this.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="alt">
+  <div class="wrap">
+    <p class="eyebrow reveal center">The method</p>
+    <h2 class="reveal center">The Thrive Method</h2>
+    <p class="lead reveal center" style="margin:14px auto 0;">Three shifts that let you be productive and well at the same time. The Blueprint walks you through the first.</p>
+    <div class="pillars">
+      <div class="card reveal">
+        <div class="pill-num">1</div>
+        <h3>Protect the Time</h3>
+        <p>Carve out protected, focused writing time in a week that teaching, service, and meetings would otherwise own. The systems that make it stick.</p>
+      </div>
+      <div class="card reveal">
+        <div class="pill-num">2</div>
+        <h3>Do the Work That Counts</h3>
+        <p>Focus on the writing and grants that actually move a research career, instead of drowning in everything at once.</p>
+      </div>
+      <div class="card reveal">
+        <div class="pill-num">3</div>
+        <h3>Build the Career</h3>
+        <p>The mentorship, networks, and strategy that turn your output into funding, promotion, and a career you're not burning out of.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VSL -->
+<section>
+  <div class="wrap">
+    <h2 class="reveal center">Watch this first</h2>
+    <div class="vsl-box reveal">
+      <div class="play"></div>
+      <div class="vsl-label">Your VSL goes here, recorded as part of the build.</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S IN IT -->
+<section class="alt">
+  <div class="wrap">
+    <p class="eyebrow reveal center">What you get</p>
+    <h2 class="reveal center">Inside the free Blueprint</h2>
+    <p class="lead reveal center" style="margin:14px auto 0;">Short, science-forward, and built for academics, not a generic productivity app.</p>
+    <div class="stack">
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>The protected-time framework</h3><p>How to find and defend real writing blocks in a week that doesn't seem to have any.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>The "work that counts" filter</h3><p>A simple way to tell which projects actually move your career, so you stop spreading yourself thin.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>The anti-burnout reset</h3><p>The mindset shift that lets you be productive and well at once, instead of trading one for the other.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>Your first-step checklist</h3><p>The exact move to make this week, so the Blueprint turns into momentum instead of another saved PDF.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow reveal center">From the researchers</p>
+    <h2 class="reveal center">Scholars who stopped surviving and started thriving</h2>
+    <div class="test-grid">
+      <div class="test reveal">
+        <p class="quote">"This retreat was everything. I had a successful NIH presentation, developed an action plan for three projects, and submitted an R&amp;R."</p>
+        <div class="test-meta"><strong>Ijeoma Opara, PhD</strong><span>Yale University</span></div>
+      </div>
+      <div class="test reveal">
+        <p class="quote">"I checked off one of my writing goals and drafted and submitted my first grant proposal."</p>
+        <div class="test-meta"><strong>Ashley Stewart, PhD</strong><span>Georgia State University</span></div>
+      </div>
+      <div class="test reveal">
+        <p class="quote">"Answers to prayers on how to navigate academia."</p>
+        <div class="test-meta"><strong>Dede Teteh, DrPH</strong><span>Chapman University</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="wrap about-grid">
+    <p class="eyebrow reveal">Who's Dr. Abrams</p>
+    <h2 class="reveal">A funded scientist who refused to burn out.</h2>
+    <p class="reveal">I'm Dr. Jasmine Abrams, a research scientist at the Yale School of Public Health with a PhD in health psychology, more than 50 peer-reviewed publications, and a federally funded research portfolio.</p>
+    <p class="reveal">I built my career in one of the most demanding environments there is, and I learned that thriving in academia is a skill, not a personality trait. Productivity and wellbeing are not a tradeoff. There's a method.</p>
+    <p class="reveal">Since 2020 I've taught that method to researchers and faculty across the country through Thrive Institute. The Blueprint is where you start.</p>
+  </div>
+</section>
+
+<!-- OPT-IN CTA -->
+<section class="optin" id="optin">
+  <div class="wrap">
+    <span class="optin-tag reveal">Free download</span>
+    <h2 class="reveal">Get the Thriving Researcher Blueprint</h2>
+    <p class="reveal">Drop your email and I'll send you the short guide to protecting your time and your output, free. When you're ready to do it with a cohort or at a retreat, we'll talk.</p>
+    <a href="https://www.thriveinstitutes.org/" class="btn reveal" target="_blank" rel="noopener">Send Me the Free Blueprint</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow reveal center">Straight answers</p>
+    <h2 class="reveal center">Questions you're probably asking</h2>
+    <div class="faq">
+      <div class="q"><button class="q-head">I genuinely don't have time for a program.<span class="q-icon">+</span></button><div class="q-body"><p>That's exactly what this fixes. The whole method is about getting protected time back, not adding to your plate. The Blueprint alone takes minutes and gives you the first step.</p></div></div>
+      <div class="q"><button class="q-head">Is this just generic productivity advice?<span class="q-icon">+</span></button><div class="q-body"><p>No. It's built by a funded Yale research scientist specifically for academics, around the realities of teaching, service, grants, and publishing. Not a habit app, a method for researchers.</p></div></div>
+      <div class="q"><button class="q-head">I've tried productivity systems before.<span class="q-icon">+</span></button><div class="q-body"><p>Most stall because they're just calendars. This is mindset, systems, and career strategy together, and the programs add a cohort of researchers keeping you accountable.</p></div></div>
+      <div class="q"><button class="q-head">Is the Blueprint really free?<span class="q-icon">+</span></button><div class="q-body"><p>Yes. The Blueprint is free and it's the first step. If you want to go deeper with the Faculty Development Accelerator or a writing retreat, that's a conversation for later, no pressure.</p></div></div>
+      <div class="q"><button class="q-head">I'm a grad student, not faculty. Is this for me?<span class="q-icon">+</span></button><div class="q-body"><p>Yes. The method works for grad students, postdocs, and faculty alike, and there are programs built for each stage. The Blueprint is a great place to start wherever you are.</p></div></div>
+      <div class="q"><button class="q-head">What happens after I download it?<span class="q-icon">+</span></button><div class="q-body"><p>I'll send you the Blueprint plus a few short emails that walk you through the first step and show you what's possible. If it resonates and you want support, you can apply to a program. If not, the Blueprint is yours to keep.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap">
+    <h2 class="reveal">You can be productive and well at the same time.</h2>
+    <p class="lead reveal center" style="margin:0 auto 28px;">Take your week back, do the work that counts, and build the career you got into research for.</p>
+    <a href="#optin" class="btn reveal">Get the Free Blueprint</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot-inner">
+    <div class="wordmark" style="color:#fff;">Dr. Jasmine Abrams<span style="color:var(--brass);">.</span></div>
+    <div class="foot-nav">
+      <a href="#optin">Free Blueprint</a>
+      <a href="#">Thrive Institute</a>
+      <a href="#">Faculty Accelerator</a>
+      <a href="#">Writing Retreat</a>
+    </div>
+    <div class="copy">&copy; 2026 Thrive Institute for Professional Development. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
+  },{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  document.querySelectorAll('.q-head').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var q = btn.parentElement;
+      var body = q.querySelector('.q-body');
+      var isOpen = q.classList.contains('open');
+      document.querySelectorAll('.q').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.q-body').style.maxHeight = null;
+      });
+      if(!isOpen){ q.classList.add('open'); body.style.maxHeight = body.scrollHeight + 'px'; }
+    });
+  });
+</script>
+<script>(function(){function fix(im){if(im.complete&&im.naturalWidth===0){im.style.display='none';}im.addEventListener('error',function(){this.style.display='none';});}document.querySelectorAll('img').forEach(fix);})();</script>
+</body>
+</html>
